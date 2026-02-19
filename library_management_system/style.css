@@ -1,0 +1,640 @@
+/* General styles */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f4;
+    text-align: center;
+    min-height: 100vh; /* Ensure the body takes at least full viewport height */
+    display: flex;
+    flex-direction: column; /* Stack elements vertically */
+    padding-bottom: 60px; /* Same as the footer height */
+}
+
+/* Navigation Bar */
+header {
+    background-color: #004080;
+    color: white;
+    padding: 15px 0;
+}
+nav ul {
+    list-style-type: none;
+    padding: 0;
+}
+nav ul li {
+    display: inline;
+    margin: 0 15px;
+}
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-size: 18px;
+}
+
+/* Hero Section */
+.hero {
+    margin-top: 50px;
+}
+.hero h2 {
+    color: #004080;
+}
+.btn {
+    display: inline-block;
+    background-color: #004080;
+    color: white;
+    padding: 10px 20px;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+/* Login Container */
+.login-container {
+    width: 300px;
+    margin: 50px auto;
+    padding: 20px;
+    background: white;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    border-radius: 5px;
+}
+
+.login-container h2 {
+    text-align: center;
+    color: #004080;
+}
+
+.login-container label {
+    display: block;
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+.login-container input, .login-container select {
+    width: 100%;
+    padding: 8px;
+    margin-top: 5px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+.login-container button {
+    width: 100%;
+    padding: 10px;
+    margin-top: 15px;
+    background-color: #004080;
+    color: white;
+    border: none;
+    cursor: pointer;
+    border-radius: 4px;
+}
+
+.login-container button:hover {
+    background-color: #002855;
+}
+
+/* Dashboard Container */
+.dashboard-container {
+    width: 80%;
+    margin: 50px auto;
+    padding: 20px;
+    background: white;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    border-radius: 5px;
+    text-align: center;
+}
+
+/* Table Styling */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+th, td {
+    border: 1px solid #ddd;
+    padding: 10px;
+    text-align: center;
+}
+th {
+    background-color: #004080;
+    color: white;
+}
+
+/* Return Button */
+button {
+    padding: 8px 12px;
+    background-color: red;
+    color: white;
+    border: none;
+    cursor: pointer;
+    border-radius: 4px;
+}
+button:hover {
+    background-color: darkred;
+}
+
+/* Dashboard Container */
+
+
+/* Table Styling */
+
+
+
+/* Add Book Form */
+#addBookForm {
+    margin-top: 20px;
+}
+#addBookForm input {
+    padding: 8px;
+    margin-right: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+#addBookForm button {
+    padding: 8px 12px;
+    background-color: green;
+    color: white;
+    border: none;
+    cursor: pointer;
+    border-radius: 4px;
+}
+#addBookForm button:hover {
+    background-color: darkgreen;
+}
+
+/* Remove Book Button */
+.remove-btn {
+    padding: 5px 10px;
+    background-color: red;
+    color: white;
+    border: none;
+    cursor: pointer;
+    border-radius: 4px;
+}
+.remove-btn:hover {
+    background-color: darkred;
+}
+
+
+
+
+
+/* General styles */
+
+
+/* Navigation Bar */
+
+
+
+
+
+/* Profile Navigation */
+.profile-nav {
+    float: right;
+    margin-right: 20px;
+}
+.navbar-profile-pic {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    vertical-align: middle;
+    margin-right: 8px;
+}
+
+/* Profile Page */
+.profile-container {
+    width: 50%;
+    margin: 50px auto;
+    padding: 20px;
+    background: white;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    border-radius: 5px;
+    text-align: left;
+}
+.profile-container h2 {
+    text-align: center;
+    color: #004080;
+}
+.profile-pic {
+    display: block;
+    margin: 0 auto 15px;
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+.profile-container label {
+    display: block;
+    font-weight: bold;
+    margin-top: 10px;
+}
+.profile-container input {
+    width: 100%;
+    padding: 8px;
+    margin-top: 5px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+.profile-container button {
+    width: 100%;
+    padding: 10px;
+    margin-top: 15px;
+    background-color: #004080;
+    color: white;
+    border: none;
+    cursor: pointer;
+    border-radius: 4px;
+}
+.profile-container button:hover {
+    background-color: #002855;
+}
+
+/* Dashboard Container */
+
+
+/* Add Book Form */
+
+
+
+
+
+/* Remove Book Button */
+
+
+
+
+/* General styles */
+
+
+/* Navigation Bar */
+
+
+
+
+
+/* Profile Navigation */
+
+
+
+/* Profile Page */
+
+
+
+
+
+
+
+/* Search Page */
+.search-container {
+    width: 50%;
+    margin: 20px auto;
+    padding: 20px;
+    background: white;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    border-radius: 5px;
+}
+.search-container input {
+    width: 80%;
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+.search-container button {
+    padding: 8px 12px;
+    background-color: #004080;
+    color: white;
+    border: none;
+    cursor: pointer;
+    border-radius: 4px;
+}
+.search-container button:hover {
+    background-color: #002855;
+}
+.search-results {
+    width: 80%;
+    margin: 20px auto;
+}
+.search-results table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+.search-results th, .search-results td {
+    border: 1px solid #ddd;
+    padding: 10px;
+    text-align: center;
+}
+.search-results th {
+    background-color: #004080;
+    color: white;
+}
+
+
+
+
+/* Navigation Bar */
+
+
+
+
+
+/* Profile Navigation */
+
+
+
+/* Profile Page */
+
+
+
+
+/* Book Details Page */
+.book-details-container {
+    width: 50%;
+    margin: 50px auto;
+    padding: 20px;
+    background: white;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    border-radius: 5px;
+    text-align: center;
+}
+.book-details-container h2 {
+    color: #004080;
+}
+.book-image {
+    display: block;
+    margin: 0 auto 15px;
+    width: 200px;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 5px;
+}
+.book-details-container p {
+    font-size: 16px;
+    margin: 5px 0;
+}
+.book-details-container button {
+    padding: 10px 15px;
+    margin: 10px;
+    border: none;
+    cursor: pointer;
+    border-radius: 5px;
+    font-size: 16px;
+}
+.book-details-container button[name="borrow"] {
+    background-color: green;
+    color: white;
+}
+.book-details-container button[name="borrow"]:hover {
+    background-color: darkgreen;
+}
+.book-details-container button[name="return"] {
+    background-color: red;
+    color: white;
+}
+.book-details-container button[name="return"]:hover {
+    background-color: darkred;
+}
+
+/* books.php page styles below*/
+
+/* Books Page */
+.books-container {
+    width: 80%;
+    margin: 30px auto;
+    padding: 20px;
+    background: white;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    border-radius: 5px;
+    text-align: center;
+}
+.books-container h2 {
+    color: #004080;
+}
+
+.filter-form {
+    margin-bottom: 20px;
+}
+.filter-form label {
+    font-weight: bold;
+    margin-right: 10px;
+}
+.filter-form select {
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.books-list {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+
+.book-item {
+    width: 200px;
+    padding: 15px;
+    background: #f9f9f9;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    text-align: center;
+}
+
+.book-image {
+    width: 100px;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 5px;
+    margin-bottom: 10px;
+}
+
+.book-item h3 {
+    font-size: 16px;
+    margin: 5px 0;
+}
+
+.book-item p {
+    font-size: 14px;
+    margin: 3px 0;
+    color: #333;
+}
+
+.book-item .btn {
+    display: inline-block;
+    background-color: #004080;
+    color: white;
+    padding: 8px 12px;
+    text-decoration: none;
+    border-radius: 4px;
+    font-size: 14px;
+    margin-top: 10px;
+}
+.book-item .btn:hover {
+    background-color: #002855;
+}
+
+/* === Media Queries === */
+
+/* For screens with max-width 1200px */
+@media (max-width: 1200px) {
+    .hero h2 {
+        font-size: 24px;
+    }
+
+    .login-container,
+    .dashboard-container {
+        width: 80%;
+    }
+}
+
+/* For screens with max-width 992px */
+@media (max-width: 992px) {
+    nav ul {
+        text-align: center;
+    }
+
+    .profile-container {
+        width: 70%;
+    }
+
+    .book-details-container {
+        width: 70%;
+    }
+
+    .books-container {
+        width: 90%;
+    }
+}
+
+/* For screens with max-width 768px */
+@media (max-width: 768px) {
+    nav ul li {
+        display: block;
+        margin: 10px 0;
+    }
+
+    .hero h2 {
+        font-size: 22px;
+    }
+
+    .login-container,
+    .profile-container,
+    .dashboard-container,
+    .search-container {
+        width: 80%;
+    }
+
+    .books-list {
+        display: block;
+    }
+
+    .book-item {
+        width: 100%;
+    }
+}
+
+@media (max-width: 600px) {
+    .fixed-footer {
+        padding: 16px 0;
+        font-size: 13px;
+    }
+
+    .footer-social a {
+        margin: 0 6px;
+    }
+}
+
+/* For screens with max-width 576px */
+@media (max-width: 576px) {
+    header {
+        padding: 10px 0;
+    }
+
+    .hero h2 {
+        font-size: 20px;
+    }
+
+    .login-container {
+        width: 70%;
+    }
+
+    .book-image {
+        width: 80px;
+        height: 120px;
+    }
+
+    .book-details-container {
+        width: 100%;
+    }
+}
+
+/* For screens with max-width 480px */
+@media (max-width: 480px) {
+    .hero h2 {
+        font-size: 18px;
+    }
+
+    .login-container {
+        width: 80%;
+        padding: 20px;
+    }
+
+    .book-item h3 {
+        font-size: 14px;
+    }
+
+    .book-item .btn {
+        font-size: 12px;
+    }
+}
+
+/* For screens with max-width 320px */
+@media (max-width: 320px) {
+    .hero h2 {
+        font-size: 16px;
+    }
+
+    .login-container {
+        padding: 25px;
+    }
+
+    .book-item h3 {
+        font-size: 12px;
+    }
+}
+
+.fixed-footer {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    background-color: #004080;
+    color: white;
+    text-align: center;
+    padding: 12px 0; /* space around content */
+    z-index: 999;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.footer-line {
+    margin-bottom: 8px; /* spacing between line and social */
+    font-size: 14px;
+}
+
+.footer-social {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.footer-social a {
+    color: white;
+    font-size: 20px;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.footer-social a:hover {
+    color: #ddd;
+}
